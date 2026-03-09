@@ -1,0 +1,249 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:2:1-21:12
+INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:2:1-21:12
+INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:2:1-21:12
+INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:2:1-21:12
+MERGED from [com.google.android.material:material:1.6.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/347fae2179b4abe012c516e154491cca/material-1.6.0/AndroidManifest.xml:17:1-26:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/cfb5ea947c53070fd0306366c76bd34b/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/2fcedc41fa4f35f08e2bc0131dc04b98/jetified-appcompat-resources-1.5.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.appcompat:appcompat:1.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1f258f1cbfa6fef254dd302c2c631b0d/appcompat-1.5.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/b3bfe8565be9e9cef9b83063da338856/jetified-viewpager2-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/b5c96a6ec07aa6692751a298e559b1e8/fragment-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/e061a7a399061306cb7acb1d0da6b8fa/jetified-activity-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/f9d202a030c93b780748652a50991340/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/03088a31916eee43014e2b6c4efc0c1f/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/651fae681d612f946ba633b4054a3431/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/288f85b2e3a23fb0a20247fa182d2a5b/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.transition:transition:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/f20a1d198a32f4841147014e9475cbbb/transition-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/5e27641f5efbb87ec7cf970102848731/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/a8e38c7f27379c849e2be3b6cfc3e9ca/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/0c73f77a0fcc398fc7a25329f90a2a2f/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/ae249e60ba5ed8f411c39ac541002f51/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/e35f2572b62e15e58a7b87256ef5d90d/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/380e8b4627808f336e73376b93cf64dd/recyclerview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/b5b7aada553f440c076f2fcb80cc2846/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/39754e8648743efc9f8bca78493dcd27/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/38460c7b8203e71cf9c381e386bc8779/jetified-lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core-ktx:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/6c7afd3613148eebcedc34a8049fc164/jetified-core-ktx-1.9.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/3ae42aa14aabfd6ee2f75de170108b90/jetified-savedstate-1.2.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/085c09936d633777cd5bbe33725e12e0/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/774685d525d2c608661e3523bbae3285/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/bc246ccb6ef443eb7e8a23f60c4a3d5f/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:17:1-37:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/52b8913488033c631ab82d772fd2f7fd/lifecycle-runtime-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/0442ff76a09b741cd56acc7b47da8351/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/a27939ae7cf78237c4e1f061c8bee378/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/80c34a3c00b0db76b2c884f86ef0778c/jetified-startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/a74c86a5fc1677dd4963c1f7afbdbcb3/jetified-tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/2d799776f8079b6790c8ec4675465112/lifecycle-livedata-2.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/24d9f034ecea18ed4703d508c2685bfd/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/ca9e06ffe5c8fd22a3dc7d9ae92cce9e/core-runtime-2.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/d50852f951d4af2e924fd823f4c32efe/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1a34b0d7df866944ef29fd9280102d81/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/616dab86b51f48ecac7309e822f5dd60/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/eff941c696c91d1a4a1b999e17c8d9f5/print-1.0.0/AndroidManifest.xml:17:1-22:12
+INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:2:1-21:12
+INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:2:1-21:12
+INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:2:1-21:12
+	package
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:3:5-35
+		INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:2:1-21:12
+		INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:2:1-21:12
+		INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:2:11-69
+application
+ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:5:5-19:19
+MERGED from [com.google.android.material:material:1.6.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/347fae2179b4abe012c516e154491cca/material-1.6.0/AndroidManifest.xml:24:5-20
+MERGED from [com.google.android.material:material:1.6.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/347fae2179b4abe012c516e154491cca/material-1.6.0/AndroidManifest.xml:24:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/cfb5ea947c53070fd0306366c76bd34b/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/cfb5ea947c53070fd0306366c76bd34b/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/bc246ccb6ef443eb7e8a23f60c4a3d5f/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/bc246ccb6ef443eb7e8a23f60c4a3d5f/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:25:5-35:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/a27939ae7cf78237c4e1f061c8bee378/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/a27939ae7cf78237c4e1f061c8bee378/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/80c34a3c00b0db76b2c884f86ef0778c/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/80c34a3c00b0db76b2c884f86ef0778c/jetified-startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:10:9-35
+	android:label
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:8:9-41
+	android:roundIcon
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:9:9-54
+	android:icon
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:7:9-43
+	android:allowBackup
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:11:9-46
+activity#com.example.todolist.MainActivity
+ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:12:9-18:20
+	android:exported
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:12:19-42
+	android:name
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:12:43-71
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:13:13-17:29
+action#android.intent.action.MAIN
+ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:14:17-69
+	android:name
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:14:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:16:17-77
+	android:name
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml:16:27-74
+uses-sdk
+INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.6.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/347fae2179b4abe012c516e154491cca/material-1.6.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.android.material:material:1.6.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/347fae2179b4abe012c516e154491cca/material-1.6.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/cfb5ea947c53070fd0306366c76bd34b/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/cfb5ea947c53070fd0306366c76bd34b/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/2fcedc41fa4f35f08e2bc0131dc04b98/jetified-appcompat-resources-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/2fcedc41fa4f35f08e2bc0131dc04b98/jetified-appcompat-resources-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1f258f1cbfa6fef254dd302c2c631b0d/appcompat-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat:1.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1f258f1cbfa6fef254dd302c2c631b0d/appcompat-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/b3bfe8565be9e9cef9b83063da338856/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/b3bfe8565be9e9cef9b83063da338856/jetified-viewpager2-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/b5c96a6ec07aa6692751a298e559b1e8/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.3.6] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/b5c96a6ec07aa6692751a298e559b1e8/fragment-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/e061a7a399061306cb7acb1d0da6b8fa/jetified-activity-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/e061a7a399061306cb7acb1d0da6b8fa/jetified-activity-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/f9d202a030c93b780748652a50991340/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/f9d202a030c93b780748652a50991340/jetified-emoji2-views-helper-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/03088a31916eee43014e2b6c4efc0c1f/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/03088a31916eee43014e2b6c4efc0c1f/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/651fae681d612f946ba633b4054a3431/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/651fae681d612f946ba633b4054a3431/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/288f85b2e3a23fb0a20247fa182d2a5b/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/288f85b2e3a23fb0a20247fa182d2a5b/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.transition:transition:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/f20a1d198a32f4841147014e9475cbbb/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/f20a1d198a32f4841147014e9475cbbb/transition-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/5e27641f5efbb87ec7cf970102848731/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/5e27641f5efbb87ec7cf970102848731/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/a8e38c7f27379c849e2be3b6cfc3e9ca/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/a8e38c7f27379c849e2be3b6cfc3e9ca/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/0c73f77a0fcc398fc7a25329f90a2a2f/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/0c73f77a0fcc398fc7a25329f90a2a2f/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/ae249e60ba5ed8f411c39ac541002f51/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/ae249e60ba5ed8f411c39ac541002f51/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/e35f2572b62e15e58a7b87256ef5d90d/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/e35f2572b62e15e58a7b87256ef5d90d/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/380e8b4627808f336e73376b93cf64dd/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/380e8b4627808f336e73376b93cf64dd/recyclerview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/b5b7aada553f440c076f2fcb80cc2846/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/b5b7aada553f440c076f2fcb80cc2846/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/39754e8648743efc9f8bca78493dcd27/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/39754e8648743efc9f8bca78493dcd27/lifecycle-viewmodel-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/38460c7b8203e71cf9c381e386bc8779/jetified-lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/38460c7b8203e71cf9c381e386bc8779/jetified-lifecycle-viewmodel-savedstate-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core-ktx:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/6c7afd3613148eebcedc34a8049fc164/jetified-core-ktx-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/6c7afd3613148eebcedc34a8049fc164/jetified-core-ktx-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/3ae42aa14aabfd6ee2f75de170108b90/jetified-savedstate-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.savedstate:savedstate:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/3ae42aa14aabfd6ee2f75de170108b90/jetified-savedstate-1.2.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/085c09936d633777cd5bbe33725e12e0/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.3.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/085c09936d633777cd5bbe33725e12e0/jetified-annotation-experimental-1.3.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/774685d525d2c608661e3523bbae3285/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/774685d525d2c608661e3523bbae3285/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/bc246ccb6ef443eb7e8a23f60c4a3d5f/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/bc246ccb6ef443eb7e8a23f60c4a3d5f/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/52b8913488033c631ab82d772fd2f7fd/lifecycle-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/52b8913488033c631ab82d772fd2f7fd/lifecycle-runtime-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/0442ff76a09b741cd56acc7b47da8351/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/0442ff76a09b741cd56acc7b47da8351/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/a27939ae7cf78237c4e1f061c8bee378/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/a27939ae7cf78237c4e1f061c8bee378/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/80c34a3c00b0db76b2c884f86ef0778c/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/80c34a3c00b0db76b2c884f86ef0778c/jetified-startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/a74c86a5fc1677dd4963c1f7afbdbcb3/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/a74c86a5fc1677dd4963c1f7afbdbcb3/jetified-tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/2d799776f8079b6790c8ec4675465112/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/2d799776f8079b6790c8ec4675465112/lifecycle-livedata-2.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/24d9f034ecea18ed4703d508c2685bfd/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.5.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/24d9f034ecea18ed4703d508c2685bfd/lifecycle-livedata-core-2.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/ca9e06ffe5c8fd22a3dc7d9ae92cce9e/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.1.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/ca9e06ffe5c8fd22a3dc7d9ae92cce9e/core-runtime-2.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/d50852f951d4af2e924fd823f4c32efe/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/d50852f951d4af2e924fd823f4c32efe/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1a34b0d7df866944ef29fd9280102d81/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1a34b0d7df866944ef29fd9280102d81/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/616dab86b51f48ecac7309e822f5dd60/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/616dab86b51f48ecac7309e822f5dd60/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/eff941c696c91d1a4a1b999e17c8d9f5/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/eff941c696c91d1a4a1b999e17c8d9f5/print-1.0.0/AndroidManifest.xml:20:5-44
+INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+		ADDED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+		INJECTED from /Users/heisenberg/Desktop/apps/TodoList/app/src/main/AndroidManifest.xml
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/bc246ccb6ef443eb7e8a23f60c4a3d5f/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/bc246ccb6ef443eb7e8a23f60c4a3d5f/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:26:9-34:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/80c34a3c00b0db76b2c884f86ef0778c/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/80c34a3c00b0db76b2c884f86ef0778c/jetified-startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.2.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/1080d6db000a335da87bdef8bc2e19f8/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:23:9-81
+permission#com.example.todolist.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:26:22-94
+uses-permission#com.example.todolist.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.9.0] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/425a8594ffec2b030ec73669a5eedbaf/core-1.9.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/bc246ccb6ef443eb7e8a23f60c4a3d5f/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/bc246ccb6ef443eb7e8a23f60c4a3d5f/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.4.1] /Users/heisenberg/.gradle/caches/transforms-2/files-2.1/bc246ccb6ef443eb7e8a23f60c4a3d5f/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
